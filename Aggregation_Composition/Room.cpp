@@ -14,10 +14,13 @@ Room::~Room()
 {
 }
 
+
+
 ostream& operator<<(ostream& os, const Room& obj)
 {
 	os << "Room name: " << obj.name;
 	os << "Room square: " << obj.square << " m2";
 	return os;
 }
+
 

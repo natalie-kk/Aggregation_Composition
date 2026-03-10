@@ -11,6 +11,9 @@ public:
 
 	~Student();
 
+	Student& operator=(const Student& obj);
+
 	friend ostream& operator<<(ostream& os, const Student& obj);
+
 };
 

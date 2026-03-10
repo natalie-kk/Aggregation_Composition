@@ -8,14 +8,12 @@ class Group
 	int size;
 public:
 	Group();
-	Group(myString nm, Student* st, int size=10);
+	Group(myString nm, Student* st);
 	~Group();
 
-	Student*& RemoveStudent(int index);
-	Student*& AddStudent(int index);
 
 	Student& operator[](int index);
 
-	friend ostream& operator<<(ostream& os, const Student& obj);
+	friend ostream& operator<<(ostream& os, const Group& obj);
 };
 

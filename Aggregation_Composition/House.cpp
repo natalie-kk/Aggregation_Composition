@@ -1,16 +1,13 @@
 ﻿#include "House.h"
 
-House::House() :adress("Unknown"), floors(5), roomcount(20)
+House::House() :adress("Unknown"), floors(5)
 {
 }
 
-House::House(myString adr, int fl, Room* rm, int rmcount)
+House::House(myString adr, int fl, Room* rm)
 {
 	adress = adr;
 	floors = fl;
-	roomcount = rmcount;
-	for (int i = 0; i < roomcount; i++)
-		rooms[i] = rm[i];
 
 }
 
@@ -18,26 +15,21 @@ House::~House()
 {
 }
 
-int House::SetRoomCount(int rmct)
-{
-	roomcount = rmct;
-	return roomcount;
-}
 
-const int House::GetRoomCount() const
+void House::ShowRoom()
 {
-	return roomcount;
-}
-
-void House::ShowRoom(int index)
-{
-	if (index < 0 || index >= MAX_ROOMS)
-		return;
-	cout << rooms[index];
+	cout << rooms;
 }
 
 
-Room& House::operator[](int index) 
+//Room& House::operator[](int index) 
+//{
+//	return rooms[index];
+//}
+
+ostream& operator<<(ostream& os, const House& obj)
 {
-	return rooms[index];
+	os << "Adress: " << obj.adress << endl << "Floors: " << obj.floors << endl;
+	os << obj.rooms;
+	return os;
 }

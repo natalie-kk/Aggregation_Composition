@@ -14,5 +14,6 @@ public:
 	~Room();
 
 	friend ostream& operator<<(ostream& os, const Room& obj);
+	//Room& operator[](int index);
 };
 

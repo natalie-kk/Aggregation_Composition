@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="Aggregation_Composition/Aggregation_Composition.vcxproj" />
+  <Project Path="Aggregation_Composition/Aggregation_Composition.vcxproj" Id="8c3f60d5-0e30-461c-a125-d8b32bb5e64b" />
 </Solution>

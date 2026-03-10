@@ -4,14 +4,10 @@ Group::Group():name("Unknown"),students(nullptr),size(1)
 {
 }
 
-Group::Group(myString nm, Student* st, int sz)
+Group::Group(myString nm, Student* st)
 {
 	name = nm;
-	size = sz;
-	students = new Student[size];
-	for (int i = 0; i < size; i++) {
-		students[i] = st[i];
-	}
+	students = st;
 }
 
 Group::~Group()
@@ -33,4 +29,11 @@ Group::~Group()
 Student& Group::operator[](int index)
 {
 	return students[index];
+}
+
+ostream& operator<<(ostream& os, const Group& obj)
+{
+	os << "Group name: " << obj.name << endl;
+	os <<"Student: " << *obj.students;
+	return os;
 }
